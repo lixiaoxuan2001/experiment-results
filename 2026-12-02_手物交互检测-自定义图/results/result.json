@@ -1,5 +1,5 @@
 {
-    "save_dir": "/project/fileset/xts0007/260802038/tmp/test_img_results",
+    "save_dir": "/project/fileset/xts0007/260802038/tmp/test_img_results_v2",
     "images": [
         {
             "file_name": "a690d9f8ccb6d07a4f2fcb0e1214b7d7.jpg",
@@ -44,6 +44,53 @@
                     },
                     "hand_pred_score": "1.0",
                     "obj_pred_score": "0.68",
+                    "sec_obj_pred_score": "None"
+                }
+            ]
+        },
+        {
+            "file_name": "a3d116abb53004de005f8a3ced3718a1.jpg",
+            "predictions": [
+                {
+                    "hand_id": 0,
+                    "hand_bbox": [
+                        "139.24983",
+                        "294.82013",
+                        "796.4784",
+                        "961.86786"
+                    ],
+                    "contact_state": "object_contact",
+                    "hand_side": "left_hand",
+                    "obj_bbox": [
+                        "560.77057",
+                        "616.5707",
+                        "974.8122",
+                        "1282.1244"
+                    ],
+                    "obj_touch": "neither_,_held",
+                    "obj_touch_scores": {
+                        "tool_,_touched": "0.0",
+                        "tool_,_held": "0.0002",
+                        "tool_,_used": "0.0002",
+                        "container_,_touched": "0.0001",
+                        "container_,_held": "0.0001",
+                        "neither_,_touched": "0.3369",
+                        "neither_,_held": "0.6624"
+                    },
+                    "second_obj_bbox": null,
+                    "grasp": "Pre-Pris",
+                    "grasp_scores": {
+                        "NP-Palm": "0.0003",
+                        "NP-Fin": "0.0527",
+                        "Pow-Pris": "0.0167",
+                        "Pre-Pris": "0.8772",
+                        "Pow-Circ": "0.0005",
+                        "Pre-Circ": "0.028",
+                        "Later": "0.0245",
+                        "Other": "0.0"
+                    },
+                    "hand_pred_score": "1.0",
+                    "obj_pred_score": "0.93",
                     "sec_obj_pred_score": "None"
                 }
             ]
@@ -138,6 +185,53 @@
                     },
                     "hand_pred_score": "1.0",
                     "obj_pred_score": "0.64",
+                    "sec_obj_pred_score": "None"
+                }
+            ]
+        },
+        {
+            "file_name": "a72b16738c803c2d13b3d64ecc51a121.jpg",
+            "predictions": [
+                {
+                    "hand_id": 0,
+                    "hand_bbox": [
+                        "128.18588",
+                        "2418.6814",
+                        "2501.4756",
+                        "4706.391"
+                    ],
+                    "contact_state": "object_contact",
+                    "hand_side": "left_hand",
+                    "obj_bbox": [
+                        "1545.8065",
+                        "2617.138",
+                        "2662.4126",
+                        "3792.8774"
+                    ],
+                    "obj_touch": "neither_,_held",
+                    "obj_touch_scores": {
+                        "tool_,_touched": "0.0",
+                        "tool_,_held": "0.0001",
+                        "tool_,_used": "0.0006",
+                        "container_,_touched": "0.0003",
+                        "container_,_held": "0.0005",
+                        "neither_,_touched": "0.1768",
+                        "neither_,_held": "0.8217"
+                    },
+                    "second_obj_bbox": null,
+                    "grasp": "Pow-Pris",
+                    "grasp_scores": {
+                        "NP-Palm": "0.0701",
+                        "NP-Fin": "0.1342",
+                        "Pow-Pris": "0.7064",
+                        "Pre-Pris": "0.0851",
+                        "Pow-Circ": "0.0003",
+                        "Pre-Circ": "0.0001",
+                        "Later": "0.0038",
+                        "Other": "0.0"
+                    },
+                    "hand_pred_score": "1.0",
+                    "obj_pred_score": "0.93",
                     "sec_obj_pred_score": "None"
                 }
             ]
