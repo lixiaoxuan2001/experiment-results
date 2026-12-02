@@ -1,12 +1,21 @@
 # 实验记录 / Experiment Results
 
-记录复现实验的结果。每个实验目录包含原图（`images/`）、我们跑出的结果（`results/`）以及实验说明（各自目录下的 `README.md`）。
+记录复现实验的结果。每个实验目录包含原图（`images/`）、结果（`results/`）和可直接打开的网页（`index.html`），以及完整的实验说明（`README.md`）。
+
+## 目录命名规范
+
+新增实验统一按 **`YYYY-MM-DD_简单总结`** 命名目录，目录内包含：
+
+- `index.html` —— 可打开的对比画廊页
+- `README.md` —— 权重路径、环境、运行命令等实验记录
+- `images/` —— 原图
+- `results/` —— 结果图 + 结构化 JSON（可选 masks）
 
 ## 实验索引
 
-| 实验 | 模型 | 论文 | 说明 |
+| 日期 | 实验 | 网页 | 说明 |
 |---|---|---|---|
-| [hands23_detector](hands23_detector/) | Hands23 detector | Towards A Richer 2D Understanding of Hands at Scale (NeurIPS 2023) | 手 / 物体 / 第二物体检测与交互分类 |
-| [hoi_detr](hoi_detr/) | HOI-DETR | Improving and Evaluating Hand-Object Interaction Detection (arXiv:2606.17384) | 手物交互检测 |
+| 2026-12-02 | Hands23 | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hands23/) | Towards A Richer 2D Understanding of Hands at Scale（NeurIPS 2023） |
+| 2026-12-02 | HOI-DETR | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hoidetr/) | Improving and Evaluating Hand-Object Interaction Detection（arXiv:2606.17384） |
 
-> 推理权重文件体积较大，不上传到本仓库；各自 README 中记录了开发机上的绝对路径。
+> 推理权重文件体积较大，不上传；各自 README 中记录了开发机上的绝对路径。
