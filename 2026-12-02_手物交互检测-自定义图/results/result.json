@@ -1,0 +1,146 @@
+{
+    "save_dir": "/project/fileset/xts0007/260802038/tmp/test_img_results",
+    "images": [
+        {
+            "file_name": "a690d9f8ccb6d07a4f2fcb0e1214b7d7.jpg",
+            "predictions": [
+                {
+                    "hand_id": 0,
+                    "hand_bbox": [
+                        "357.33987",
+                        "1571.9227",
+                        "2538.3245",
+                        "3593.675"
+                    ],
+                    "contact_state": "object_contact",
+                    "hand_side": "left_hand",
+                    "obj_bbox": [
+                        "572.47437",
+                        "1074.7069",
+                        "2397.5713",
+                        "2497.2874"
+                    ],
+                    "obj_touch": "neither_,_held",
+                    "obj_touch_scores": {
+                        "tool_,_touched": "0.0",
+                        "tool_,_held": "0.0005",
+                        "tool_,_used": "0.0007",
+                        "container_,_touched": "0.0016",
+                        "container_,_held": "0.0037",
+                        "neither_,_touched": "0.1913",
+                        "neither_,_held": "0.8022"
+                    },
+                    "second_obj_bbox": null,
+                    "grasp": "NP-Palm",
+                    "grasp_scores": {
+                        "NP-Palm": "0.3503",
+                        "NP-Fin": "0.1556",
+                        "Pow-Pris": "0.2296",
+                        "Pre-Pris": "0.0699",
+                        "Pow-Circ": "0.1734",
+                        "Pre-Circ": "0.0189",
+                        "Later": "0.0024",
+                        "Other": "0.0"
+                    },
+                    "hand_pred_score": "1.0",
+                    "obj_pred_score": "0.68",
+                    "sec_obj_pred_score": "None"
+                }
+            ]
+        },
+        {
+            "file_name": "e4903208fc6b19425345547467b0061c.jpg",
+            "predictions": [
+                {
+                    "hand_id": 0,
+                    "hand_bbox": [
+                        "868.8099",
+                        "2160.4404",
+                        "2703.2026",
+                        "4423.928"
+                    ],
+                    "contact_state": "object_contact",
+                    "hand_side": "left_hand",
+                    "obj_bbox": [
+                        "1577.1897",
+                        "664.784",
+                        "2823.67",
+                        "4335.3613"
+                    ],
+                    "obj_touch": "container_,_held",
+                    "obj_touch_scores": {
+                        "tool_,_touched": "0.0",
+                        "tool_,_held": "0.0001",
+                        "tool_,_used": "0.0",
+                        "container_,_touched": "0.0001",
+                        "container_,_held": "0.996",
+                        "neither_,_touched": "0.0",
+                        "neither_,_held": "0.0039"
+                    },
+                    "second_obj_bbox": null,
+                    "grasp": "Pow-Pris",
+                    "grasp_scores": {
+                        "NP-Palm": "0.0",
+                        "NP-Fin": "0.0",
+                        "Pow-Pris": "0.9932",
+                        "Pre-Pris": "0.0066",
+                        "Pow-Circ": "0.0",
+                        "Pre-Circ": "0.0",
+                        "Later": "0.0002",
+                        "Other": "0.0"
+                    },
+                    "hand_pred_score": "1.0",
+                    "obj_pred_score": "0.99",
+                    "sec_obj_pred_score": "None"
+                }
+            ]
+        },
+        {
+            "file_name": "9bd1a18426464dc16413e9a36d49bc0b.jpg",
+            "predictions": [
+                {
+                    "hand_id": 0,
+                    "hand_bbox": [
+                        "29.281317",
+                        "3103.1255",
+                        "1611.936",
+                        "5368.717"
+                    ],
+                    "contact_state": "object_contact",
+                    "hand_side": "left_hand",
+                    "obj_bbox": [
+                        "383.26245",
+                        "2683.8003",
+                        "2523.1445",
+                        "4061.3438"
+                    ],
+                    "obj_touch": "tool_,_held",
+                    "obj_touch_scores": {
+                        "tool_,_touched": "0.0002",
+                        "tool_,_held": "0.4859",
+                        "tool_,_used": "0.4741",
+                        "container_,_touched": "0.0",
+                        "container_,_held": "0.0206",
+                        "neither_,_touched": "0.0",
+                        "neither_,_held": "0.0192"
+                    },
+                    "second_obj_bbox": null,
+                    "grasp": "Pre-Pris",
+                    "grasp_scores": {
+                        "NP-Palm": "0.0001",
+                        "NP-Fin": "0.0571",
+                        "Pow-Pris": "0.0237",
+                        "Pre-Pris": "0.8906",
+                        "Pow-Circ": "0.0",
+                        "Pre-Circ": "0.0007",
+                        "Later": "0.0278",
+                        "Other": "0.0"
+                    },
+                    "hand_pred_score": "1.0",
+                    "obj_pred_score": "0.64",
+                    "sec_obj_pred_score": "None"
+                }
+            ]
+        }
+    ]
+}

@@ -6,7 +6,7 @@
 
 新增实验统一按 **`YYYY-MM-DD_简单总结`** 命名目录，目录内包含：
 
-- `index.html` —— 可打开的对比画廊页
+- `index.html` —— 可打开的对比画廊页（含图例与逐图解读）
 - `README.md` —— 权重路径、环境、运行命令等实验记录
 - `images/` —— 原图
 - `results/` —— 结果图 + 结构化 JSON（可选 masks）
@@ -15,7 +15,8 @@
 
 | 日期 | 实验 | 网页 | 说明 |
 |---|---|---|---|
-| 2026-12-02 | Hands23 | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hands23/) | Towards A Richer 2D Understanding of Hands at Scale（NeurIPS 2023） |
-| 2026-12-02 | HOI-DETR | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hoidetr/) | Improving and Evaluating Hand-Object Interaction Detection（arXiv:2606.17384） |
+| 2026-12-02 | Hands23（官方示例） | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hands23/) | Towards A Richer 2D Understanding of Hands at Scale（NeurIPS 2023） |
+| 2026-12-02 | HOI-DETR（官方示例） | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-hoidetr/) | Improving and Evaluating Hand-Object Interaction Detection（arXiv:2606.17384） |
+| 2026-12-02 | Hands23（自定义图片） | [打开](https://lixiaoxuan2001.github.io/experiment-results/2026-12-02_手物交互检测-自定义图/) | 用 Hands23 推理自定义图片 |
 
 > 推理权重文件体积较大，不上传；各自 README 中记录了开发机上的绝对路径。
