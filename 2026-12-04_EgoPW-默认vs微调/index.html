@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EgoPW 默认 vs 微调 · 2026-12-04</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;margin:24px;background:#151a20;color:#e5e9ee}
+a{color:#8cc7ff}h1{font-size:24px}h2{font-size:18px}
+.card{border:1px solid #58616d;border-radius:8px;padding:14px;margin:16px 0}
+.meta{color:#aeb6c0}img{max-width:100%;border-radius:6px;border:1px solid #58616d}
+.note{max-width:1100px;color:#aeb6c0}b{color:#9fe39f}
+</style>
+<h1>EgoPW：默认模型 vs 微调模型（10 张对比）</h1>
+<p class="note">100 张跨序列 PA-MPJPE：默认 <b>67.40</b> mm → 微调 <b>48.51</b> mm（平均提升 <b>18.90</b> mm）。左：默认模型；右：微调模型。青色=预测 20 关节骨架，红色=EgoPW 伪 2D 重投影点。</p>
+<div class="card">
+<h2>1. soshi_new · soshi_new/office1</h2>
+<p class="meta">默认 137.7 mm → 微调 47.9 mm · 提升 <b>89.8</b> mm</p>
+<img src="results/cmp_01_soshi_new__soshi_new_office1__img_002006__1928.jpg" alt="img_002006.jpg">
+</div><div class="card">
+<h2>2. chao · chao/rountunda2</h2>
+<p class="meta">默认 116.2 mm → 微调 32.4 mm · 提升 <b>83.7</b> mm</p>
+<img src="results/cmp_02_chao__chao_rountunda2__img_001285__1147.jpg" alt="img_001285.jpg">
+</div><div class="card">
+<h2>3. binchen · binchen/rountunda2</h2>
+<p class="meta">默认 125.6 mm → 微调 58.4 mm · 提升 <b>67.2</b> mm</p>
+<img src="results/cmp_03_binchen__binchen_rountunda2__img-04142021135428-1010__932.jpg" alt="img-04142021135428-1010.jpg">
+</div><div class="card">
+<h2>4. mengyu_new · mengyu_new/out1</h2>
+<p class="meta">默认 102.8 mm → 微调 41.7 mm · 提升 <b>61.1</b> mm</p>
+<img src="results/cmp_04_mengyu_new__mengyu_new_out1__img_002231__2036.jpg" alt="img_002231.jpg">
+</div><div class="card">
+<h2>5. kripa_new · kripa_new/office1</h2>
+<p class="meta">默认 127.8 mm → 微调 67.9 mm · 提升 <b>59.9</b> mm</p>
+<img src="results/cmp_05_kripa_new__kripa_new_office1__img-04142021154534-1073__1034.jpg" alt="img-04142021154534-1073.jpg">
+</div><div class="card">
+<h2>6. zhili_new · zhili_new/rountunda4</h2>
+<p class="meta">默认 87.5 mm → 微调 34.5 mm · 提升 <b>53.0</b> mm</p>
+<img src="results/cmp_06_zhili_new__zhili_new_rountunda4__img_001461__1327.jpg" alt="img_001461.jpg">
+</div><div class="card">
+<h2>7. chao_new · chao_new/office1</h2>
+<p class="meta">默认 76.2 mm → 微调 38.9 mm · 提升 <b>37.3</b> mm</p>
+<img src="results/cmp_07_chao_new__chao_new_office1__img_001154__1109.jpg" alt="img_001154.jpg">
+</div><div class="card">
+<h2>8. lingjie_new · lingjie_new/stairs1</h2>
+<p class="meta">默认 77.7 mm → 微调 41.0 mm · 提升 <b>36.7</b> mm</p>
+<img src="results/cmp_08_lingjie_new__lingjie_new_stairs1__img_000769__574.jpg" alt="img_000769.jpg">
+</div><div class="card">
+<h2>9. lingjie · lingjie/office2</h2>
+<p class="meta">默认 83.1 mm → 微调 48.9 mm · 提升 <b>34.2</b> mm</p>
+<img src="results/cmp_09_lingjie__lingjie_office2__img-04032021155606-1796__1723.jpg" alt="img-04032021155606-1796.jpg">
+</div><div class="card">
+<h2>10. kripa · kripa/office2</h2>
+<p class="meta">默认 100.6 mm → 微调 67.9 mm · 提升 <b>32.7</b> mm</p>
+<img src="results/cmp_10_kripa__kripa_office2__img_001752__1706.jpg" alt="img_001752.jpg">
+</div>
+</html>

@@ -1,0 +1,92 @@
+[
+  {
+    "uid": "soshi_new__soshi_new_office1__img_002006__1928",
+    "image_name": "img_002006.jpg",
+    "seq": "soshi_new/office1",
+    "subject": "soshi_new",
+    "default_mm": 137.69220286595126,
+    "finetuned_mm": 47.88709670502531,
+    "improvement_mm": 89.80510616092596
+  },
+  {
+    "uid": "chao__chao_rountunda2__img_001285__1147",
+    "image_name": "img_001285.jpg",
+    "seq": "chao/rountunda2",
+    "subject": "chao",
+    "default_mm": 116.16496768893255,
+    "finetuned_mm": 32.42721833675623,
+    "improvement_mm": 83.73774935217631
+  },
+  {
+    "uid": "binchen__binchen_rountunda2__img-04142021135428-1010__932",
+    "image_name": "img-04142021135428-1010.jpg",
+    "seq": "binchen/rountunda2",
+    "subject": "binchen",
+    "default_mm": 125.60770761654675,
+    "finetuned_mm": 58.40618266801126,
+    "improvement_mm": 67.20152494853548
+  },
+  {
+    "uid": "mengyu_new__mengyu_new_out1__img_002231__2036",
+    "image_name": "img_002231.jpg",
+    "seq": "mengyu_new/out1",
+    "subject": "mengyu_new",
+    "default_mm": 102.80537305197858,
+    "finetuned_mm": 41.66189700004586,
+    "improvement_mm": 61.143476051932716
+  },
+  {
+    "uid": "kripa_new__kripa_new_office1__img-04142021154534-1073__1034",
+    "image_name": "img-04142021154534-1073.jpg",
+    "seq": "kripa_new/office1",
+    "subject": "kripa_new",
+    "default_mm": 127.83497512909776,
+    "finetuned_mm": 67.93835756811049,
+    "improvement_mm": 59.896617560987266
+  },
+  {
+    "uid": "zhili_new__zhili_new_rountunda4__img_001461__1327",
+    "image_name": "img_001461.jpg",
+    "seq": "zhili_new/rountunda4",
+    "subject": "zhili_new",
+    "default_mm": 87.51020876016992,
+    "finetuned_mm": 34.49064477274764,
+    "improvement_mm": 53.01956398742227
+  },
+  {
+    "uid": "chao_new__chao_new_office1__img_001154__1109",
+    "image_name": "img_001154.jpg",
+    "seq": "chao_new/office1",
+    "subject": "chao_new",
+    "default_mm": 76.23375074141474,
+    "finetuned_mm": 38.90286024734743,
+    "improvement_mm": 37.33089049406731
+  },
+  {
+    "uid": "lingjie_new__lingjie_new_stairs1__img_000769__574",
+    "image_name": "img_000769.jpg",
+    "seq": "lingjie_new/stairs1",
+    "subject": "lingjie_new",
+    "default_mm": 77.66913593814911,
+    "finetuned_mm": 41.005914013240755,
+    "improvement_mm": 36.663221924908356
+  },
+  {
+    "uid": "lingjie__lingjie_office2__img-04032021155606-1796__1723",
+    "image_name": "img-04032021155606-1796.jpg",
+    "seq": "lingjie/office2",
+    "subject": "lingjie",
+    "default_mm": 83.06720797272389,
+    "finetuned_mm": 48.87648355756671,
+    "improvement_mm": 34.190724415157185
+  },
+  {
+    "uid": "kripa__kripa_office2__img_001752__1706",
+    "image_name": "img_001752.jpg",
+    "seq": "kripa/office2",
+    "subject": "kripa",
+    "default_mm": 100.56994838586125,
+    "finetuned_mm": 67.88808774834251,
+    "improvement_mm": 32.68186063751874
+  }
+]
